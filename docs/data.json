@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-24",
-  "generated_at": "2026-12-24 02:32 UTC",
+  "as_of": "2026-12-25",
+  "generated_at": "2026-12-25 02:30 UTC",
   "commodities": {
     "crude": {
       "name": "WTI Crude Oil",
@@ -17,19 +17,19 @@
                 "median": 0.0
               },
               "t+1": {
-                "avg": -2.18,
-                "median": -2.24
+                "avg": -2.04,
+                "median": -2.05
               },
               "t+3": {
-                "avg": -4.7,
-                "median": -6.14
+                "avg": -2.19,
+                "median": -2.67
               },
               "t+5": {
-                "avg": -5.3,
-                "median": -6.74
+                "avg": -6.62,
+                "median": -8.57
               },
               "hit_rate": 85.8,
-              "avg_abs": 2.69
+              "avg_abs": 2.55
             },
             "bullish": {
               "count": 753,
@@ -38,19 +38,19 @@
                 "median": 0.0
               },
               "t+1": {
-                "avg": -1.61,
-                "median": -2.24
+                "avg": -1.47,
+                "median": -2.05
               },
               "t+3": {
-                "avg": -4.13,
-                "median": -6.14
+                "avg": -1.69,
+                "median": -2.67
               },
               "t+5": {
-                "avg": -4.52,
-                "median": -6.74
+                "avg": -5.8,
+                "median": -8.57
               },
               "hit_rate": 14.2,
-              "avg_abs": 2.09
+              "avg_abs": 1.96
             },
             "neutral": {
               "count": 815,
@@ -59,19 +59,19 @@
                 "median": 0.0
               },
               "t+1": {
-                "avg": -1.63,
-                "median": -2.24
+                "avg": -1.48,
+                "median": -2.05
               },
               "t+3": {
-                "avg": -4.61,
-                "median": -6.14
+                "avg": -1.99,
+                "median": -2.67
               },
               "t+5": {
-                "avg": -5.07,
-                "median": -6.74
+                "avg": -6.45,
+                "median": -8.57
               },
               "hit_rate": null,
-              "avg_abs": 2.19
+              "avg_abs": 2.05
             }
           },
           "primary_window": "t+1",
@@ -405,18 +405,18 @@
             "expected": -2760.8,
             "t0": 0.0,
             "t+1": 0.85,
-            "t+3": 0.1,
+            "t+3": 0.05,
             "t+5": NaN
           }
         ]
       },
       "backtests": {
         "Trend (20/50 MA)": {
-          "total_return_pct": 88.2,
-          "cagr_pct": 23.5,
+          "total_return_pct": 89.2,
+          "cagr_pct": 23.7,
           "sharpe": 0.72,
           "max_drawdown_pct": -34.7,
-          "day_win_rate_pct": 50.7,
+          "day_win_rate_pct": 50.8,
           "exposure_pct": 99.9,
           "num_trades": 14,
           "trade_win_rate_pct": 71.4,
@@ -3436,7 +3436,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.8824
+              "equity": 1.8832
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.8916
             }
           ],
           "recent_trades": [
@@ -3555,11 +3559,11 @@
           ]
         },
         "Donchian breakout (20/10)": {
-          "total_return_pct": 11.6,
-          "cagr_pct": 3.7,
+          "total_return_pct": 12.2,
+          "cagr_pct": 3.9,
           "sharpe": 0.3,
           "max_drawdown_pct": -44.3,
-          "day_win_rate_pct": 51.0,
+          "day_win_rate_pct": 51.1,
           "exposure_pct": 97.2,
           "num_trades": 13,
           "trade_win_rate_pct": 46.2,
@@ -6579,7 +6583,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.1161
+              "equity": 1.1166
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.1215
             }
           ],
           "recent_trades": [
@@ -6690,11 +6698,11 @@
           ]
         },
         "MACD (12/26/9)": {
-          "total_return_pct": -79.8,
-          "cagr_pct": -41.4,
+          "total_return_pct": -79.9,
+          "cagr_pct": -41.5,
           "sharpe": -1.08,
           "max_drawdown_pct": -82.5,
-          "day_win_rate_pct": 45.2,
+          "day_win_rate_pct": 45.1,
           "exposure_pct": 99.9,
           "num_trades": 71,
           "trade_win_rate_pct": 25.4,
@@ -9714,7 +9722,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.2021
+              "equity": 0.202
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.2011
             }
           ],
           "recent_trades": [
@@ -9841,11 +9853,11 @@
           ]
         },
         "Momentum (90d)": {
-          "total_return_pct": -80.2,
-          "cagr_pct": -41.8,
-          "sharpe": -1.1,
-          "max_drawdown_pct": -81.5,
-          "day_win_rate_pct": 46.1,
+          "total_return_pct": -80.1,
+          "cagr_pct": -41.7,
+          "sharpe": -1.09,
+          "max_drawdown_pct": -81.6,
+          "day_win_rate_pct": 46.2,
           "exposure_pct": 99.9,
           "num_trades": 50,
           "trade_win_rate_pct": 18.0,
@@ -12865,7 +12877,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.1978
+              "equity": 0.1977
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.1985
             }
           ],
           "recent_trades": [
@@ -12986,17 +13002,17 @@
               "entry_date": "2026-12-21",
               "exit_date": "2026-12-23",
               "entry": 81.94,
-              "exit": 81.33,
-              "ret_pct": -0.74
+              "exit": 81.29,
+              "ret_pct": -0.79
             }
           ]
         },
         "Keltner breakout (ATR)": {
-          "total_return_pct": -50.5,
-          "cagr_pct": -20.9,
-          "sharpe": -0.37,
+          "total_return_pct": -50.2,
+          "cagr_pct": -20.8,
+          "sharpe": -0.36,
           "max_drawdown_pct": -54.0,
-          "day_win_rate_pct": 49.3,
+          "day_win_rate_pct": 49.4,
           "exposure_pct": 92.3,
           "num_trades": 9,
           "trade_win_rate_pct": 11.1,
@@ -16016,7 +16032,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.4955
+              "equity": 0.4957
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.4979
             }
           ],
           "recent_trades": [
@@ -16095,11 +16115,11 @@
           ]
         },
         "Supertrend (10,3)": {
-          "total_return_pct": -7.9,
-          "cagr_pct": -2.7,
-          "sharpe": 0.14,
+          "total_return_pct": -7.5,
+          "cagr_pct": -2.6,
+          "sharpe": 0.15,
           "max_drawdown_pct": -59.1,
-          "day_win_rate_pct": 49.5,
+          "day_win_rate_pct": 49.6,
           "exposure_pct": 99.9,
           "num_trades": 15,
           "trade_win_rate_pct": 53.3,
@@ -19119,7 +19139,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.9208
+              "equity": 0.9213
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.9253
             }
           ],
           "recent_trades": [
@@ -22270,6 +22294,10 @@
             },
             {
               "date": "2026-12-23",
+              "equity": 0.7457
+            },
+            {
+              "date": "2026-12-24",
               "equity": 0.7457
             }
           ],
@@ -25422,6 +25450,10 @@
             {
               "date": "2026-12-23",
               "equity": 0.9126
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.9126
             }
           ],
           "recent_trades": [
@@ -25548,14 +25580,14 @@
           ]
         },
         "Seasonality (month bias)": {
-          "total_return_pct": -55.4,
+          "total_return_pct": -55.6,
           "cagr_pct": -23.7,
-          "sharpe": -0.44,
+          "sharpe": -0.45,
           "max_drawdown_pct": -61.6,
           "day_win_rate_pct": 47.5,
           "exposure_pct": 99.9,
-          "num_trades": 100,
-          "trade_win_rate_pct": 41.0,
+          "num_trades": 101,
+          "trade_win_rate_pct": 40.6,
           "avg_trade_pct": -0.43,
           "equity_curve": [
             {
@@ -28572,18 +28604,14 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.4459
+              "equity": 0.4462
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.444
             }
           ],
           "recent_trades": [
-            {
-              "side": "Short",
-              "entry_date": "2026-05-21",
-              "exit_date": "2026-06-01",
-              "entry": 96.35,
-              "exit": 92.16,
-              "ret_pct": 4.35
-            },
             {
               "side": "Long",
               "entry_date": "2026-06-01",
@@ -28693,8 +28721,16 @@
               "entry_date": "2026-12-07",
               "exit_date": "2026-12-23",
               "entry": 81.59,
-              "exit": 81.33,
-              "ret_pct": 0.32
+              "exit": 81.29,
+              "ret_pct": 0.37
+            },
+            {
+              "side": "Long",
+              "entry_date": "2026-12-23",
+              "exit_date": "2026-12-24",
+              "entry": 81.29,
+              "exit": 80.93,
+              "ret_pct": -0.44
             }
           ]
         },
@@ -28704,7 +28740,7 @@
           "sharpe": -0.84,
           "max_drawdown_pct": -48.9,
           "day_win_rate_pct": 36.9,
-          "exposure_pct": 13.7,
+          "exposure_pct": 13.6,
           "num_trades": 103,
           "trade_win_rate_pct": 37.9,
           "avg_trade_pct": -0.38,
@@ -31723,6 +31759,10 @@
             },
             {
               "date": "2026-12-23",
+              "equity": 0.6198
+            },
+            {
+              "date": "2026-12-24",
               "equity": 0.6198
             }
           ],
@@ -34875,6 +34915,10 @@
             {
               "date": "2026-12-23",
               "equity": 0.6921
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.6921
             }
           ],
           "recent_trades": [
@@ -35192,12 +35236,12 @@
             "entry": 85.72,
             "sl": 92.69,
             "target": 71.78,
-            "exit_date": "2026-12-23",
-            "exit": 81.33,
+            "exit_date": "2026-12-24",
+            "exit": 80.93,
             "reason": "Open",
-            "ret_pct": 5.12,
-            "r_multiple": 0.63,
-            "hold_days": 26
+            "ret_pct": 5.59,
+            "r_multiple": 0.69,
+            "hold_days": 27
           }
         ]
       },
@@ -35207,12 +35251,12 @@
         "name": "WTI Crude Oil",
         "unit": "$/bbl",
         "available": true,
-        "last": 81.33,
+        "last": 80.93,
         "verdict": "Bearish",
         "conviction": 2,
         "trend": "down",
-        "ma20": 81.87,
-        "ma50": 88.62,
+        "ma20": 81.73,
+        "ma50": 88.33,
         "latest_event": {
           "date": "2026-12-18",
           "actual": 423309.0,
@@ -35227,8 +35271,8 @@
           "hit_rate": 85.8,
           "count": 738,
           "t+1": {
-            "avg": -2.18,
-            "median": -2.24
+            "avg": -2.04,
+            "median": -2.05
           }
         },
         "news_tilt": "neutral",
@@ -35237,13 +35281,13 @@
           "bearish": 0
         },
         "levels": {
-          "entry": 81.33,
-          "stop": 85.62,
-          "target": 72.75
+          "entry": 80.93,
+          "stop": 85.1,
+          "target": 72.6
         },
         "leans_on_strategy": "Trend (20/50 MA)",
         "leans_on_stats": {
-          "cagr_pct": 23.5,
+          "cagr_pct": 23.7,
           "sharpe": 0.72,
           "max_drawdown_pct": -34.7,
           "trade_win_rate_pct": 71.4
@@ -35252,14 +35296,14 @@
         "mcx": {
           "symbol": "MCX:CRUDEOIL27JANFUT",
           "unit": "\u20b9/bbl",
-          "lp": 7558.0,
-          "chp": -3.7
+          "lp": 7529.0,
+          "chp": -0.53
         },
         "levels_inr": {
           "unit": "\u20b9/bbl",
-          "entry": 7558.0,
-          "stop": 7956.67,
-          "target": 6760.66
+          "entry": 7529.0,
+          "stop": 7916.94,
+          "target": 6754.05
         }
       }
     },
@@ -35278,19 +35322,19 @@
                 "median": 0.0
               },
               "t+1": {
-                "avg": -1.5,
-                "median": -3.46
+                "avg": 2.33,
+                "median": 3.96
               },
               "t+3": {
-                "avg": 0.32,
-                "median": 0.57
+                "avg": -1.27,
+                "median": -3.92
               },
               "t+5": {
-                "avg": -3.09,
-                "median": -6.98
+                "avg": -1.36,
+                "median": -4.16
               },
-              "hit_rate": 69.0,
-              "avg_abs": 4.15
+              "hit_rate": 32.5,
+              "avg_abs": 4.73
             },
             "bullish": {
               "count": 250,
@@ -35299,19 +35343,19 @@
                 "median": 0.0
               },
               "t+1": {
-                "avg": -1.88,
-                "median": -3.13
+                "avg": 1.44,
+                "median": 1.86
               },
               "t+3": {
-                "avg": -0.02,
-                "median": 0.57
+                "avg": -1.44,
+                "median": -3.92
               },
               "t+5": {
-                "avg": -2.95,
-                "median": -4.92
+                "avg": -1.45,
+                "median": -4.16
               },
-              "hit_rate": 29.2,
-              "avg_abs": 3.89
+              "hit_rate": 60.8,
+              "avg_abs": 4.4
             },
             "neutral": {
               "count": 360,
@@ -35320,19 +35364,19 @@
                 "median": 0.0
               },
               "t+1": {
-                "avg": -0.69,
-                "median": -1.02
+                "avg": 1.65,
+                "median": 1.73
               },
               "t+3": {
-                "avg": 1.01,
-                "median": 0.57
+                "avg": 0.02,
+                "median": -1.29
               },
               "t+5": {
-                "avg": -0.98,
+                "avg": 0.07,
                 "median": -1.62
               },
               "hit_rate": null,
-              "avg_abs": 3.62
+              "avg_abs": 3.97
             }
           },
           "primary_window": "t+1",
@@ -35666,18 +35710,18 @@
             "expected": -139.4,
             "t0": 0.0,
             "t+1": -2.02,
-            "t+3": -11.85,
+            "t+3": -0.78,
             "t+5": NaN
           }
         ]
       },
       "backtests": {
         "Trend (20/50 MA)": {
-          "total_return_pct": -18.6,
-          "cagr_pct": -6.7,
-          "sharpe": 0.31,
+          "total_return_pct": -19.2,
+          "cagr_pct": -6.9,
+          "sharpe": 0.3,
           "max_drawdown_pct": -75.6,
-          "day_win_rate_pct": 49.7,
+          "day_win_rate_pct": 49.6,
           "exposure_pct": 99.9,
           "num_trades": 17,
           "trade_win_rate_pct": 47.1,
@@ -38697,7 +38741,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.8138
+              "equity": 0.9159
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.8078
             }
           ],
           "recent_trades": [
@@ -38824,15 +38872,15 @@
           ]
         },
         "Donchian breakout (20/10)": {
-          "total_return_pct": -90.0,
+          "total_return_pct": -90.1,
           "cagr_pct": -53.8,
           "sharpe": -0.57,
           "max_drawdown_pct": -92.5,
-          "day_win_rate_pct": 50.0,
+          "day_win_rate_pct": 49.9,
           "exposure_pct": 96.8,
           "num_trades": 20,
           "trade_win_rate_pct": 40.0,
-          "avg_trade_pct": -7.25,
+          "avg_trade_pct": -7.28,
           "equity_curve": [
             {
               "date": "2023-12-26",
@@ -41848,7 +41896,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.0995
+              "equity": 0.112
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.0988
             }
           ],
           "recent_trades": [
@@ -41967,19 +42019,19 @@
             {
               "side": "Long",
               "entry_date": "2026-11-27",
-              "exit_date": "2026-12-23",
+              "exit_date": "2026-12-24",
               "entry": 3.49,
-              "exit": 3.15,
-              "ret_pct": -9.83
+              "exit": 3.12,
+              "ret_pct": -10.48
             }
           ]
         },
         "MACD (12/26/9)": {
-          "total_return_pct": -49.2,
-          "cagr_pct": -20.2,
-          "sharpe": 0.14,
+          "total_return_pct": -48.8,
+          "cagr_pct": -20.0,
+          "sharpe": 0.15,
           "max_drawdown_pct": -84.3,
-          "day_win_rate_pct": 51.1,
+          "day_win_rate_pct": 51.2,
           "exposure_pct": 99.9,
           "num_trades": 56,
           "trade_win_rate_pct": 37.5,
@@ -44999,7 +45051,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.5083
+              "equity": 0.4582
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.5123
             }
           ],
           "recent_trades": [
@@ -45126,9 +45182,9 @@
           ]
         },
         "Momentum (90d)": {
-          "total_return_pct": -93.3,
+          "total_return_pct": -93.4,
           "cagr_pct": -59.5,
-          "sharpe": -0.7,
+          "sharpe": -0.71,
           "max_drawdown_pct": -95.5,
           "day_win_rate_pct": 48.7,
           "exposure_pct": 99.9,
@@ -48150,7 +48206,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.067
+              "equity": 0.0754
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.0665
             }
           ],
           "recent_trades": [
@@ -48277,8 +48337,8 @@
           ]
         },
         "Keltner breakout (ATR)": {
-          "total_return_pct": -95.9,
-          "cagr_pct": -65.7,
+          "total_return_pct": -96.0,
+          "cagr_pct": -65.8,
           "sharpe": -0.96,
           "max_drawdown_pct": -96.4,
           "day_win_rate_pct": 49.9,
@@ -51301,7 +51361,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.0406
+              "equity": 0.0456
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.0403
             }
           ],
           "recent_trades": [
@@ -51412,15 +51476,15 @@
           ]
         },
         "Supertrend (10,3)": {
-          "total_return_pct": -30.2,
-          "cagr_pct": -11.3,
-          "sharpe": 0.27,
+          "total_return_pct": -30.8,
+          "cagr_pct": -11.5,
+          "sharpe": 0.26,
           "max_drawdown_pct": -65.0,
-          "day_win_rate_pct": 50.5,
+          "day_win_rate_pct": 50.4,
           "exposure_pct": 99.9,
           "num_trades": 23,
           "trade_win_rate_pct": 52.2,
-          "avg_trade_pct": 1.16,
+          "avg_trade_pct": 1.13,
           "equity_curve": [
             {
               "date": "2023-12-26",
@@ -54436,7 +54500,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.6976
+              "equity": 0.7854
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.6925
             }
           ],
           "recent_trades": [
@@ -54555,20 +54623,20 @@
             {
               "side": "Long",
               "entry_date": "2026-11-09",
-              "exit_date": "2026-12-23",
+              "exit_date": "2026-12-24",
               "entry": 3.22,
-              "exit": 3.15,
-              "ret_pct": -2.18
+              "exit": 3.12,
+              "ret_pct": -2.89
             }
           ]
         },
         "RSI(2) mean-reversion": {
-          "total_return_pct": 8.2,
-          "cagr_pct": 2.7,
+          "total_return_pct": 7.5,
+          "cagr_pct": 2.4,
           "sharpe": 0.23,
-          "max_drawdown_pct": -33.2,
-          "day_win_rate_pct": 50.0,
-          "exposure_pct": 13.5,
+          "max_drawdown_pct": -33.7,
+          "day_win_rate_pct": 49.5,
+          "exposure_pct": 13.6,
           "num_trades": 32,
           "trade_win_rate_pct": 68.8,
           "avg_trade_pct": 1.16,
@@ -57587,7 +57655,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.0824
+              "equity": 1.2182
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.0745
             }
           ],
           "recent_trades": [
@@ -57719,7 +57791,7 @@
           "sharpe": 0.66,
           "max_drawdown_pct": -45.4,
           "day_win_rate_pct": 58.0,
-          "exposure_pct": 9.2,
+          "exposure_pct": 9.1,
           "num_trades": 38,
           "trade_win_rate_pct": 78.9,
           "avg_trade_pct": 2.55,
@@ -60738,6 +60810,10 @@
             },
             {
               "date": "2026-12-23",
+              "equity": 1.7449
+            },
+            {
+              "date": "2026-12-24",
               "equity": 1.7446
             }
           ],
@@ -60865,9 +60941,9 @@
           ]
         },
         "Seasonality (month bias)": {
-          "total_return_pct": -86.1,
-          "cagr_pct": -48.3,
-          "sharpe": -0.4,
+          "total_return_pct": -86.0,
+          "cagr_pct": -48.2,
+          "sharpe": -0.39,
           "max_drawdown_pct": -93.3,
           "day_win_rate_pct": 51.7,
           "exposure_pct": 99.9,
@@ -63889,7 +63965,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.1386
+              "equity": 0.1249
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.1397
             }
           ],
           "recent_trades": [
@@ -64017,7 +64097,7 @@
         },
         "Inventory/Event edge": {
           "total_return_pct": -69.7,
-          "cagr_pct": -32.9,
+          "cagr_pct": -32.8,
           "sharpe": -0.99,
           "max_drawdown_pct": -74.6,
           "day_win_rate_pct": 47.3,
@@ -67040,6 +67120,10 @@
             },
             {
               "date": "2026-12-23",
+              "equity": 0.3034
+            },
+            {
+              "date": "2026-12-24",
               "equity": 0.3034
             }
           ],
@@ -70192,6 +70276,10 @@
             {
               "date": "2026-12-23",
               "equity": 0.6951
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.6951
             }
           ],
           "recent_trades": [
@@ -70817,12 +70905,12 @@
           },
           {
             "side": "Long",
-            "entry_date": "2026-12-23",
-            "entry": 3.15,
-            "sl": 2.82,
-            "target": 3.81,
-            "exit_date": "2026-12-23",
-            "exit": 3.15,
+            "entry_date": "2026-12-24",
+            "entry": 3.12,
+            "sl": 2.8,
+            "target": 3.78,
+            "exit_date": "2026-12-24",
+            "exit": 3.12,
             "reason": "Open",
             "ret_pct": 0.0,
             "r_multiple": 0.0,
@@ -70836,11 +70924,11 @@
         "name": "Natural Gas",
         "unit": "$/MMBtu",
         "available": true,
-        "last": 3.15,
+        "last": 3.12,
         "verdict": "Neutral",
-        "conviction": 0,
+        "conviction": 1,
         "trend": "up",
-        "ma20": 3.61,
+        "ma20": 3.62,
         "ma50": 3.28,
         "latest_event": {
           "date": "2026-12-18",
@@ -70853,11 +70941,11 @@
         },
         "event_edge": {
           "direction": "bearish",
-          "hit_rate": 69.0,
+          "hit_rate": 32.5,
           "count": 274,
           "t+1": {
-            "avg": -1.5,
-            "median": -3.46
+            "avg": 2.33,
+            "median": 3.96
           }
         },
         "news_tilt": "neutral",
@@ -70866,7 +70954,7 @@
           "bearish": 0
         },
         "levels": {
-          "entry": 3.15,
+          "entry": 3.12,
           "stop": null,
           "target": null
         },
@@ -70877,16 +70965,16 @@
           "max_drawdown_pct": -45.4,
           "trade_win_rate_pct": 78.9
         },
-        "rationale": "Neutral: trend is up; latest report skews bearish and that has an edge historically.",
+        "rationale": "Neutral: trend is up.",
         "mcx": {
           "symbol": "MCX:NATURALGAS26DECFUT",
           "unit": "\u20b9/MMBtu",
-          "lp": 326.6,
-          "chp": -1.63
+          "lp": 319.8,
+          "chp": -2.2
         },
         "levels_inr": {
           "unit": "\u20b9/MMBtu",
-          "entry": 326.6,
+          "entry": 319.8,
           "stop": null,
           "target": null
         }
@@ -70896,12 +70984,12 @@
       "name": "Gold",
       "unit": "$/oz",
       "event": "macro",
-      "n_events": 572,
+      "n_events": 571,
       "study": {
         "summary": {
           "by_direction": {
             "bearish": {
-              "count": 291,
+              "count": 290,
               "t0": {
                 "avg": 0.0,
                 "median": 0.0
@@ -70918,8 +71006,8 @@
                 "avg": 0.24,
                 "median": 0.22
               },
-              "hit_rate": 45.4,
-              "avg_abs": 0.8
+              "hit_rate": 45.5,
+              "avg_abs": 0.81
             },
             "bullish": {
               "count": 281,
@@ -70936,7 +71024,7 @@
                 "median": 0.17
               },
               "t+5": {
-                "avg": 0.22,
+                "avg": 0.21,
                 "median": 0.32
               },
               "hit_rate": 55.9,
@@ -70944,7 +71032,7 @@
             }
           },
           "primary_window": "t+1",
-          "n": 572
+          "n": 571
         },
         "events": [
           {
@@ -71264,7 +71352,7 @@
             "t0": 0.0,
             "t+1": 2.63,
             "t+3": -0.08,
-            "t+5": 0.04
+            "t+5": -0.56
           },
           {
             "date": "2026-12-17",
@@ -71275,17 +71363,17 @@
             "t0": 0.0,
             "t+1": -1.52,
             "t+3": -3.41,
-            "t+5": NaN
+            "t+5": -2.35
           }
         ]
       },
       "backtests": {
         "Trend (20/50 MA)": {
-          "total_return_pct": 54.0,
-          "cagr_pct": 15.5,
-          "sharpe": 0.76,
+          "total_return_pct": 53.7,
+          "cagr_pct": 15.4,
+          "sharpe": 0.75,
           "max_drawdown_pct": -26.6,
-          "day_win_rate_pct": 53.9,
+          "day_win_rate_pct": 53.8,
           "exposure_pct": 99.9,
           "num_trades": 10,
           "trade_win_rate_pct": 40.0,
@@ -74305,7 +74393,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.5402
+              "equity": 1.5495
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.5375
             }
           ],
           "recent_trades": [
@@ -74392,11 +74484,11 @@
           ]
         },
         "Donchian breakout (20/10)": {
-          "total_return_pct": 90.3,
-          "cagr_pct": 24.0,
-          "sharpe": 1.08,
+          "total_return_pct": 90.0,
+          "cagr_pct": 23.9,
+          "sharpe": 1.07,
           "max_drawdown_pct": -19.0,
-          "day_win_rate_pct": 55.1,
+          "day_win_rate_pct": 55.0,
           "exposure_pct": 93.9,
           "num_trades": 7,
           "trade_win_rate_pct": 57.1,
@@ -77416,7 +77508,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.9032
+              "equity": 1.9147
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.8999
             }
           ],
           "recent_trades": [
@@ -77479,8 +77575,8 @@
           ]
         },
         "MACD (12/26/9)": {
-          "total_return_pct": -25.0,
-          "cagr_pct": -9.2,
+          "total_return_pct": -24.8,
+          "cagr_pct": -9.1,
           "sharpe": -0.31,
           "max_drawdown_pct": -33.6,
           "day_win_rate_pct": 50.5,
@@ -80503,7 +80599,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.7504
+              "equity": 0.7459
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.7517
             }
           ],
           "recent_trades": [
@@ -80630,11 +80730,11 @@
           ]
         },
         "Momentum (90d)": {
-          "total_return_pct": 105.5,
-          "cagr_pct": 27.2,
-          "sharpe": 1.19,
+          "total_return_pct": 105.1,
+          "cagr_pct": 27.1,
+          "sharpe": 1.18,
           "max_drawdown_pct": -18.8,
-          "day_win_rate_pct": 54.1,
+          "day_win_rate_pct": 54.0,
           "exposure_pct": 99.9,
           "num_trades": 6,
           "trade_win_rate_pct": 66.7,
@@ -83654,7 +83754,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 2.0551
+              "equity": 2.0675
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 2.0515
             }
           ],
           "recent_trades": [
@@ -83709,11 +83813,11 @@
           ]
         },
         "Keltner breakout (ATR)": {
-          "total_return_pct": 107.6,
-          "cagr_pct": 27.7,
-          "sharpe": 1.21,
+          "total_return_pct": 107.3,
+          "cagr_pct": 27.5,
+          "sharpe": 1.2,
           "max_drawdown_pct": -19.0,
-          "day_win_rate_pct": 55.4,
+          "day_win_rate_pct": 55.3,
           "exposure_pct": 93.9,
           "num_trades": 5,
           "trade_win_rate_pct": 60.0,
@@ -86733,7 +86837,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 2.0764
+              "equity": 2.089
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 2.0728
             }
           ],
           "recent_trades": [
@@ -86780,11 +86888,11 @@
           ]
         },
         "Supertrend (10,3)": {
-          "total_return_pct": 49.5,
-          "cagr_pct": 14.4,
+          "total_return_pct": 49.2,
+          "cagr_pct": 14.3,
           "sharpe": 0.71,
           "max_drawdown_pct": -21.1,
-          "day_win_rate_pct": 53.4,
+          "day_win_rate_pct": 53.3,
           "exposure_pct": 99.9,
           "num_trades": 15,
           "trade_win_rate_pct": 46.7,
@@ -89804,7 +89912,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.4947
+              "equity": 1.5037
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.492
             }
           ],
           "recent_trades": [
@@ -92956,6 +93068,10 @@
             {
               "date": "2026-12-23",
               "equity": 1.012
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.012
             }
           ],
           "recent_trades": [
@@ -93084,10 +93200,10 @@
         "Bollinger reversion": {
           "total_return_pct": -21.3,
           "cagr_pct": -7.7,
-          "sharpe": -0.81,
+          "sharpe": -0.8,
           "max_drawdown_pct": -24.8,
           "day_win_rate_pct": 37.0,
-          "exposure_pct": 13.3,
+          "exposure_pct": 13.2,
           "num_trades": 43,
           "trade_win_rate_pct": 46.5,
           "avg_trade_pct": -0.5,
@@ -96107,6 +96223,10 @@
             {
               "date": "2026-12-23",
               "equity": 0.7875
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.7875
             }
           ],
           "recent_trades": [
@@ -96233,11 +96353,11 @@
           ]
         },
         "Seasonality (month bias)": {
-          "total_return_pct": 16.3,
+          "total_return_pct": 16.5,
           "cagr_pct": 5.2,
           "sharpe": 0.34,
           "max_drawdown_pct": -21.6,
-          "day_win_rate_pct": 53.0,
+          "day_win_rate_pct": 53.1,
           "exposure_pct": 99.9,
           "num_trades": 58,
           "trade_win_rate_pct": 48.3,
@@ -99257,7 +99377,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.1633
+              "equity": 1.1564
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.1653
             }
           ],
           "recent_trades": [
@@ -102408,6 +102532,10 @@
             },
             {
               "date": "2026-12-23",
+              "equity": 1.0723
+            },
+            {
+              "date": "2026-12-24",
               "equity": 1.0723
             }
           ],
@@ -105560,6 +105688,10 @@
             {
               "date": "2026-12-23",
               "equity": 1.2407
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.2407
             }
           ],
           "recent_trades": [
@@ -105775,12 +105907,12 @@
         "name": "Gold",
         "unit": "$/oz",
         "available": true,
-        "last": 3640.2,
+        "last": 3646.7,
         "verdict": "Neutral",
         "conviction": 0,
         "trend": "down",
-        "ma20": 3696.91,
-        "ma50": 3859.49,
+        "ma20": 3701.38,
+        "ma50": 3849.84,
         "latest_event": {
           "date": "2026-12-17",
           "surprise": -0.53,
@@ -105805,27 +105937,27 @@
           "bearish": 0
         },
         "levels": {
-          "entry": 3640.2,
+          "entry": 3646.7,
           "stop": null,
           "target": null
         },
         "leans_on_strategy": "Keltner breakout (ATR)",
         "leans_on_stats": {
-          "cagr_pct": 27.7,
-          "sharpe": 1.21,
+          "cagr_pct": 27.5,
+          "sharpe": 1.2,
           "max_drawdown_pct": -19.0,
           "trade_win_rate_pct": 60.0
         },
         "rationale": "Neutral: trend is down; latest report skews bullish and that has an edge historically.",
         "mcx": {
-          "symbol": "MCX:GOLD27FEBFUT",
+          "symbol": "MCX:GOLD26DECFUT",
           "unit": "\u20b9/10g",
-          "lp": 124305.0,
-          "chp": 0.29
+          "lp": 125497.0,
+          "chp": -1.78
         },
         "levels_inr": {
           "unit": "\u20b9/10g",
-          "entry": 124305.0,
+          "entry": 125497.0,
           "stop": null,
           "target": null
         }
@@ -105835,30 +105967,30 @@
       "name": "Silver",
       "unit": "$/oz",
       "event": "macro",
-      "n_events": 572,
+      "n_events": 571,
       "study": {
         "summary": {
           "by_direction": {
             "bearish": {
-              "count": 291,
+              "count": 290,
               "t0": {
                 "avg": 0.0,
                 "median": 0.0
               },
               "t+1": {
                 "avg": -0.1,
-                "median": 0.16
+                "median": 0.17
               },
               "t+3": {
                 "avg": -0.13,
-                "median": -0.01
+                "median": 0.0
               },
               "t+5": {
                 "avg": 0.06,
-                "median": 0.0
+                "median": 0.01
               },
-              "hit_rate": 46.0,
-              "avg_abs": 1.57
+              "hit_rate": 45.9,
+              "avg_abs": 1.58
             },
             "bullish": {
               "count": 281,
@@ -105875,15 +106007,15 @@
                 "median": -0.28
               },
               "t+5": {
-                "avg": -0.04,
-                "median": 0.25
+                "avg": -0.05,
+                "median": 0.23
               },
               "hit_rate": 52.0,
               "avg_abs": 1.5
             }
           },
           "primary_window": "t+1",
-          "n": 572
+          "n": 571
         },
         "events": [
           {
@@ -106203,7 +106335,7 @@
             "t0": 0.0,
             "t+1": 4.69,
             "t+3": 1.31,
-            "t+5": 2.23
+            "t+5": 0.19
           },
           {
             "date": "2026-12-17",
@@ -106214,17 +106346,17 @@
             "t0": 0.0,
             "t+1": -1.33,
             "t+3": -5.41,
-            "t+5": NaN
+            "t+5": -1.31
           }
         ]
       },
       "backtests": {
         "Trend (20/50 MA)": {
-          "total_return_pct": 170.8,
-          "cagr_pct": 39.5,
-          "sharpe": 0.96,
+          "total_return_pct": 167.9,
+          "cagr_pct": 38.9,
+          "sharpe": 0.95,
           "max_drawdown_pct": -49.1,
-          "day_win_rate_pct": 53.8,
+          "day_win_rate_pct": 53.7,
           "exposure_pct": 99.9,
           "num_trades": 12,
           "trade_win_rate_pct": 33.3,
@@ -109244,7 +109376,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 2.7077
+              "equity": 2.7653
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 2.6791
             }
           ],
           "recent_trades": [
@@ -109347,11 +109483,11 @@
           ]
         },
         "Donchian breakout (20/10)": {
-          "total_return_pct": 36.1,
-          "cagr_pct": 10.9,
+          "total_return_pct": 34.7,
+          "cagr_pct": 10.5,
           "sharpe": 0.46,
           "max_drawdown_pct": -57.3,
-          "day_win_rate_pct": 52.2,
+          "day_win_rate_pct": 52.1,
           "exposure_pct": 95.1,
           "num_trades": 15,
           "trade_win_rate_pct": 26.7,
@@ -112371,7 +112507,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.3613
+              "equity": 1.3903
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.3469
             }
           ],
           "recent_trades": [
@@ -112498,11 +112638,11 @@
           ]
         },
         "MACD (12/26/9)": {
-          "total_return_pct": -32.3,
-          "cagr_pct": -12.2,
-          "sharpe": -0.04,
+          "total_return_pct": -31.5,
+          "cagr_pct": -11.9,
+          "sharpe": -0.03,
           "max_drawdown_pct": -62.1,
-          "day_win_rate_pct": 47.5,
+          "day_win_rate_pct": 47.6,
           "exposure_pct": 99.9,
           "num_trades": 61,
           "trade_win_rate_pct": 29.5,
@@ -115522,7 +115662,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.6774
+              "equity": 0.6639
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.6846
             }
           ],
           "recent_trades": [
@@ -115649,11 +115793,11 @@
           ]
         },
         "Momentum (90d)": {
-          "total_return_pct": 141.7,
-          "cagr_pct": 34.3,
-          "sharpe": 0.88,
+          "total_return_pct": 139.1,
+          "cagr_pct": 33.8,
+          "sharpe": 0.87,
           "max_drawdown_pct": -45.9,
-          "day_win_rate_pct": 53.4,
+          "day_win_rate_pct": 53.3,
           "exposure_pct": 99.9,
           "num_trades": 28,
           "trade_win_rate_pct": 42.9,
@@ -118673,7 +118817,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 2.4168
+              "equity": 2.4682
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 2.3913
             }
           ],
           "recent_trades": [
@@ -118800,11 +118948,11 @@
           ]
         },
         "Keltner breakout (ATR)": {
-          "total_return_pct": 67.9,
-          "cagr_pct": 18.9,
-          "sharpe": 0.62,
+          "total_return_pct": 66.1,
+          "cagr_pct": 18.5,
+          "sharpe": 0.61,
           "max_drawdown_pct": -61.6,
-          "day_win_rate_pct": 52.8,
+          "day_win_rate_pct": 52.7,
           "exposure_pct": 93.8,
           "num_trades": 11,
           "trade_win_rate_pct": 36.4,
@@ -121824,7 +121972,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 1.6787
+              "equity": 1.7144
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.661
             }
           ],
           "recent_trades": [
@@ -121919,9 +122071,9 @@
           ]
         },
         "Supertrend (10,3)": {
-          "total_return_pct": -40.2,
-          "cagr_pct": -15.8,
-          "sharpe": -0.13,
+          "total_return_pct": -39.5,
+          "cagr_pct": -15.5,
+          "sharpe": -0.12,
           "max_drawdown_pct": -57.3,
           "day_win_rate_pct": 47.7,
           "exposure_pct": 99.9,
@@ -124943,7 +125095,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.5983
+              "equity": 0.5864
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.6047
             }
           ],
           "recent_trades": [
@@ -128094,6 +128250,10 @@
             },
             {
               "date": "2026-12-23",
+              "equity": 1.2087
+            },
+            {
+              "date": "2026-12-24",
               "equity": 1.2087
             }
           ],
@@ -131246,6 +131406,10 @@
             {
               "date": "2026-12-23",
               "equity": 1.3401
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.3401
             }
           ],
           "recent_trades": [
@@ -131372,9 +131536,9 @@
           ]
         },
         "Seasonality (month bias)": {
-          "total_return_pct": -59.6,
-          "cagr_pct": -26.1,
-          "sharpe": -0.41,
+          "total_return_pct": -59.1,
+          "cagr_pct": -25.8,
+          "sharpe": -0.4,
           "max_drawdown_pct": -78.2,
           "day_win_rate_pct": 50.5,
           "exposure_pct": 99.9,
@@ -134396,7 +134560,11 @@
             },
             {
               "date": "2026-12-23",
-              "equity": 0.4045
+              "equity": 0.3964
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.4087
             }
           ],
           "recent_trades": [
@@ -137548,6 +137716,10 @@
             {
               "date": "2026-12-23",
               "equity": 0.9558
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 0.9558
             }
           ],
           "recent_trades": [
@@ -137676,7 +137848,7 @@
         "Event + Trend filter": {
           "total_return_pct": 17.8,
           "cagr_pct": 5.6,
-          "sharpe": 0.41,
+          "sharpe": 0.4,
           "max_drawdown_pct": -26.8,
           "day_win_rate_pct": 49.2,
           "exposure_pct": 8.6,
@@ -140699,6 +140871,10 @@
             {
               "date": "2026-12-23",
               "equity": 1.1781
+            },
+            {
+              "date": "2026-12-24",
+              "equity": 1.1781
             }
           ],
           "recent_trades": [
@@ -141005,12 +141181,12 @@
         "name": "Silver",
         "unit": "$/oz",
         "available": true,
-        "last": 42.31,
+        "last": 42.75,
         "verdict": "Neutral",
         "conviction": 1,
         "trend": "down",
-        "ma20": 43.22,
-        "ma50": 47.94,
+        "ma20": 43.31,
+        "ma50": 47.66,
         "latest_event": {
           "date": "2026-12-17",
           "surprise": -0.53,
@@ -141035,27 +141211,27 @@
           "bearish": 0
         },
         "levels": {
-          "entry": 42.31,
+          "entry": 42.75,
           "stop": null,
           "target": null
         },
         "leans_on_strategy": "Trend (20/50 MA)",
         "leans_on_stats": {
-          "cagr_pct": 39.5,
-          "sharpe": 0.96,
+          "cagr_pct": 38.9,
+          "sharpe": 0.95,
           "max_drawdown_pct": -49.1,
           "trade_win_rate_pct": 33.3
         },
         "rationale": "Neutral: trend is down.",
         "mcx": {
-          "symbol": "MCX:SILVER27MARFUT",
+          "symbol": "MCX:SILVER26DECFUT",
           "unit": "\u20b9/kg",
-          "lp": 147795.0,
-          "chp": 1.05
+          "lp": 156386.0,
+          "chp": -1.65
         },
         "levels_inr": {
           "unit": "\u20b9/kg",
-          "entry": 147795.0,
+          "entry": 156386.0,
           "stop": null,
           "target": null
         }
@@ -141068,12 +141244,12 @@
       "name": "WTI Crude Oil",
       "unit": "$/bbl",
       "available": true,
-      "last": 81.33,
+      "last": 80.93,
       "verdict": "Bearish",
       "conviction": 2,
       "trend": "down",
-      "ma20": 81.87,
-      "ma50": 88.62,
+      "ma20": 81.73,
+      "ma50": 88.33,
       "latest_event": {
         "date": "2026-12-18",
         "actual": 423309.0,
@@ -141088,8 +141264,8 @@
         "hit_rate": 85.8,
         "count": 738,
         "t+1": {
-          "avg": -2.18,
-          "median": -2.24
+          "avg": -2.04,
+          "median": -2.05
         }
       },
       "news_tilt": "neutral",
@@ -141098,13 +141274,13 @@
         "bearish": 0
       },
       "levels": {
-        "entry": 81.33,
-        "stop": 85.62,
-        "target": 72.75
+        "entry": 80.93,
+        "stop": 85.1,
+        "target": 72.6
       },
       "leans_on_strategy": "Trend (20/50 MA)",
       "leans_on_stats": {
-        "cagr_pct": 23.5,
+        "cagr_pct": 23.7,
         "sharpe": 0.72,
         "max_drawdown_pct": -34.7,
         "trade_win_rate_pct": 71.4
@@ -141113,14 +141289,14 @@
       "mcx": {
         "symbol": "MCX:CRUDEOIL27JANFUT",
         "unit": "\u20b9/bbl",
-        "lp": 7558.0,
-        "chp": -3.7
+        "lp": 7529.0,
+        "chp": -0.53
       },
       "levels_inr": {
         "unit": "\u20b9/bbl",
-        "entry": 7558.0,
-        "stop": 7956.67,
-        "target": 6760.66
+        "entry": 7529.0,
+        "stop": 7916.94,
+        "target": 6754.05
       }
     },
     {
@@ -141128,11 +141304,11 @@
       "name": "Natural Gas",
       "unit": "$/MMBtu",
       "available": true,
-      "last": 3.15,
+      "last": 3.12,
       "verdict": "Neutral",
-      "conviction": 0,
+      "conviction": 1,
       "trend": "up",
-      "ma20": 3.61,
+      "ma20": 3.62,
       "ma50": 3.28,
       "latest_event": {
         "date": "2026-12-18",
@@ -141145,11 +141321,11 @@
       },
       "event_edge": {
         "direction": "bearish",
-        "hit_rate": 69.0,
+        "hit_rate": 32.5,
         "count": 274,
         "t+1": {
-          "avg": -1.5,
-          "median": -3.46
+          "avg": 2.33,
+          "median": 3.96
         }
       },
       "news_tilt": "neutral",
@@ -141158,7 +141334,7 @@
         "bearish": 0
       },
       "levels": {
-        "entry": 3.15,
+        "entry": 3.12,
         "stop": null,
         "target": null
       },
@@ -141169,16 +141345,16 @@
         "max_drawdown_pct": -45.4,
         "trade_win_rate_pct": 78.9
       },
-      "rationale": "Neutral: trend is up; latest report skews bearish and that has an edge historically.",
+      "rationale": "Neutral: trend is up.",
       "mcx": {
         "symbol": "MCX:NATURALGAS26DECFUT",
         "unit": "\u20b9/MMBtu",
-        "lp": 326.6,
-        "chp": -1.63
+        "lp": 319.8,
+        "chp": -2.2
       },
       "levels_inr": {
         "unit": "\u20b9/MMBtu",
-        "entry": 326.6,
+        "entry": 319.8,
         "stop": null,
         "target": null
       }
@@ -141188,12 +141364,12 @@
       "name": "Gold",
       "unit": "$/oz",
       "available": true,
-      "last": 3640.2,
+      "last": 3646.7,
       "verdict": "Neutral",
       "conviction": 0,
       "trend": "down",
-      "ma20": 3696.91,
-      "ma50": 3859.49,
+      "ma20": 3701.38,
+      "ma50": 3849.84,
       "latest_event": {
         "date": "2026-12-17",
         "surprise": -0.53,
@@ -141218,27 +141394,27 @@
         "bearish": 0
       },
       "levels": {
-        "entry": 3640.2,
+        "entry": 3646.7,
         "stop": null,
         "target": null
       },
       "leans_on_strategy": "Keltner breakout (ATR)",
       "leans_on_stats": {
-        "cagr_pct": 27.7,
-        "sharpe": 1.21,
+        "cagr_pct": 27.5,
+        "sharpe": 1.2,
         "max_drawdown_pct": -19.0,
         "trade_win_rate_pct": 60.0
       },
       "rationale": "Neutral: trend is down; latest report skews bullish and that has an edge historically.",
       "mcx": {
-        "symbol": "MCX:GOLD27FEBFUT",
+        "symbol": "MCX:GOLD26DECFUT",
         "unit": "\u20b9/10g",
-        "lp": 124305.0,
-        "chp": 0.29
+        "lp": 125497.0,
+        "chp": -1.78
       },
       "levels_inr": {
         "unit": "\u20b9/10g",
-        "entry": 124305.0,
+        "entry": 125497.0,
         "stop": null,
         "target": null
       }
@@ -141248,12 +141424,12 @@
       "name": "Silver",
       "unit": "$/oz",
       "available": true,
-      "last": 42.31,
+      "last": 42.75,
       "verdict": "Neutral",
       "conviction": 1,
       "trend": "down",
-      "ma20": 43.22,
-      "ma50": 47.94,
+      "ma20": 43.31,
+      "ma50": 47.66,
       "latest_event": {
         "date": "2026-12-17",
         "surprise": -0.53,
@@ -141278,33 +141454,78 @@
         "bearish": 0
       },
       "levels": {
-        "entry": 42.31,
+        "entry": 42.75,
         "stop": null,
         "target": null
       },
       "leans_on_strategy": "Trend (20/50 MA)",
       "leans_on_stats": {
-        "cagr_pct": 39.5,
-        "sharpe": 0.96,
+        "cagr_pct": 38.9,
+        "sharpe": 0.95,
         "max_drawdown_pct": -49.1,
         "trade_win_rate_pct": 33.3
       },
       "rationale": "Neutral: trend is down.",
       "mcx": {
-        "symbol": "MCX:SILVER27MARFUT",
+        "symbol": "MCX:SILVER26DECFUT",
         "unit": "\u20b9/kg",
-        "lp": 147795.0,
-        "chp": 1.05
+        "lp": 156386.0,
+        "chp": -1.65
       },
       "levels_inr": {
         "unit": "\u20b9/kg",
-        "entry": 147795.0,
+        "entry": 156386.0,
         "stop": null,
         "target": null
       }
     }
   ],
   "news_all": [
+    {
+      "source": "OilPrice",
+      "title": "Japan\u2019s Nuclear Comeback Is Running Out of Time",
+      "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government\u2019s plans for broader decarbonisation. However, several challenge",
+      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "OilPrice",
+      "title": "These Zombie Energy Projects Are Rising From the Dead",
+      "summary": "Over the course of the global clean energy transition, we\u2019ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen. As of",
+      "link": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "OilPrice",
+      "title": "Syria\u2019s Energy Comeback Threatens Russia\u2019s Middle Eastern Ambitions",
+      "summary": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria\u2019s oil, gas, and power infrastructure followin",
+      "link": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "OilPrice",
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back ",
+      "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "OilPrice",
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
     {
       "source": "OilPrice",
       "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
@@ -141333,62 +141554,17 @@
       "why": ""
     },
     {
-      "source": "OilPrice",
-      "title": "China Makes New Inroads Into Central Asia\u2019s Energy and Mining Sectors",
-      "summary": "Construction of the China\u2013Kyrgyzstan\u2013Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations",
-      "link": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "OilPrice",
-      "title": "Russia\u2019s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-      "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to mak",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "OilPrice",
-      "title": "U.S. Oil Rig Count Continues to Creep Up",
-      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69",
-      "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "OilPrice",
-      "title": "Germany's Chemical Industry Braces for a Tougher 2027",
-      "summary": "Following a brief reprieve earlier this year, Germany\u2019s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe\u2019s chemicals",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "OilPrice",
-      "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
-      "summary": "Crude oil inventories in the United States saw an increase of 800,000 barrels during the week ending December 18, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The inc",
-      "link": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
       "source": "Investing Commodities",
-      "title": "Oil holds losses as traders weigh Middle East risks against resilient supply",
+      "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
       "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+      "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "Investing Commodities",
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
       "summary": "",
       "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
       "commodity": null,
@@ -141397,36 +141573,9 @@
     },
     {
       "source": "Investing Commodities",
-      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+      "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
       "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "Investing Commodities",
-      "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
-      "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/us-drivers-face-highest-prechristmas-fuel-prices-since-y2k-data-shows-5102859",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "Investing Commodities",
-      "title": "South America battles deadly floods as El Ni\u00f1o threatens more heavy rain",
-      "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain-5102731",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "Investing Commodities",
-      "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
-      "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
+      "link": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
       "commodity": null,
       "impact": null,
       "why": ""
@@ -141442,25 +141591,79 @@
     },
     {
       "source": "Investing Commodities",
-      "title": "Gold prices volatile after U.S. inflation hotter than expected in November",
+      "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
       "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
+      "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Investing Commodities",
+      "title": "Euronext wheat edges up as Russia extends grain export duty waiver",
+      "summary": "",
+      "link": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Investing Commodities",
+      "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
+      "summary": "",
+      "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Investing Commodities",
+      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+      "summary": "",
+      "link": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "Investing Economy",
-      "title": "China says US violated WTO obligations in annual compliance report",
+      "title": "Japan agrees record $10 billion in US troop hosting payment",
       "summary": "",
-      "link": "https://www.investing.com/news/economy-news/china-says-us-violated-wto-obligations-in-annual-compliance-report-5103612",
+      "link": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "Investing Economy",
-      "title": "US, China trade truce lends Christmas lift to stocks",
+      "title": "Trump says he imposed 100% tariff on anthracite coal imports",
+      "summary": "",
+      "link": "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Investing Economy",
+      "title": "Core inflation in Japan\u2019s capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "summary": "",
+      "link": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Investing Economy",
+      "title": "Japan\u2019s cabinet approves record budget, raising sustainability questions",
+      "summary": "",
+      "link": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Investing Economy",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
       "summary": "",
       "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
       "commodity": null,
@@ -141469,27 +141672,18 @@
     },
     {
       "source": "Investing Economy",
-      "title": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
       "summary": "",
-      "link": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
+      "link": "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "Investing Economy",
-      "title": "Japan\u2019s key services inflation stays elevated in November",
+      "title": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
       "summary": "",
-      "link": "https://www.investing.com/news/economy-news/japans-key-services-inflation-stays-elevated-in-november-5103460",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "Investing Economy",
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-      "summary": "",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
+      "link": "https://www.investing.com/news/economy-news/highlightsreuters-interview-with-ecb-policymaker-stournaras-5103740",
       "commodity": null,
       "impact": null,
       "why": ""
@@ -141504,100 +141698,91 @@
       "why": ""
     },
     {
-      "source": "Investing Economy",
-      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+      "source": "ET Markets",
+      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "summary": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh share sale and an offer for sale by existing",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "ET Markets",
+      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+      "summary": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap sto",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "ET Markets",
+      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+      "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive inf",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "ET Markets",
+      "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+      "summary": "Wall Street advanced during a shortened pre-Christmas session, with megacap gains lifting all major indexes. An extension of the US-China trade truce supported sentiment, although chip-export restrictions remained an ove",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "ET Markets",
+      "title": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
       "summary": "",
-      "link": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
-      "source": "Investing Economy",
-      "title": "U.S. Energy Department proposes rules to bar risky foreign power-grid gear",
+      "source": "ET Markets",
+      "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
       "summary": "",
-      "link": "https://www.investing.com/news/economy-news/us-energy-department-proposes-rules-to-bar-risky-foreign-powergrid-gear-5103176",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "ET Markets",
-      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-      "summary": "Gold edged lower as persistent inflation strengthened expectations that the Federal Reserve may raise interest rates again next year. Spot prices slipped 0.2% to $3,615.88 an ounce, although February US futures gained 0.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "summary": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "ET Markets",
-      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
-      "summary": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "ET Markets",
-      "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
-      "summary": "With about $9 billion in Bitcoin options set to expire on Christmas Day, traders are watching for outsized moves while US markets are closed. Holiday-thinned liquidity may heighten price sensitivity, even as Bitcoin's ra",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "ET Markets",
-      "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
-      "summary": "Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and ",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "ET Markets",
-      "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-      "summary": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic grow",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "ET Markets",
-      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
-      "summary": "Choice Equity Broking's Sachin Gupta recommends buying ASK Automotive, Paytm and Medanta for Thursday, citing improving technical indicators, key support levels and potential upside towards their respective price targets",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "ET Markets",
-      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-      "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "ET Markets",
-      "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
-      "summary": "Wall Street indexes traded unevenly Wednesday as technology losses offset gains across the market sectors. November inflation and economic growth reinforced expectations that Federal Reserve rates could rise in January. ",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+      "title": "India bonds post first weekly loss in three on oil spike",
+      "summary": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crud",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
       "commodity": null,
       "impact": null,
       "why": ""
     },
     {
       "source": "Mining/Metals",
-      "title": "Chile orders open-ended halt of Anglo\u2019s Los Bronces mine",
-      "summary": "Regulators gave no restart date as prosecutors question CEO Duncan Wanblad and officials weigh compensation for farmers.",
-      "link": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+      "title": "The record, the plunge and the heists: Most popular stories of gold\u2019s worst year since 2013",
+      "summary": "Gold set a record near $5,600 in January and suffered its worst one-day plunge since the 1980s before the month was out. Readers still found plenty to enjoy.",
+      "link": "https://www.mining.com/gold-price-most-popular-stories-2026/",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Mining/Metals",
+      "title": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
+      "summary": "Copper expansion and a potential Congo stake sale are in focus as commodity trading profit heads for a near-record year.",
+      "link": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
       "commodity": null,
       "impact": null,
       "why": ""
@@ -141607,6 +141792,24 @@
       "title": "TIMELINE: Los Bronces spill \u2014 from power failure to mine shutdown",
       "summary": "The spills from Los Bronces mine exemplify Murphy's Law: \"Anything that can go wrong, will go wrong.\"",
       "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Mining/Metals",
+      "title": "Anglo American extends Los Bronces halt for 15 business days",
+      "summary": "A restart will depend on repairs to the cathode plant\u2019s water system and sign-off from the relevant Chilean authorities.",
+      "link": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/",
+      "commodity": null,
+      "impact": null,
+      "why": ""
+    },
+    {
+      "source": "Mining/Metals",
+      "title": "Chile orders open-ended halt of Anglo\u2019s Los Bronces mine",
+      "summary": "Regulators gave no restart date as prosecutors question CEO Duncan Wanblad and officials weigh compensation for farmers.",
+      "link": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
       "commodity": null,
       "impact": null,
       "why": ""
@@ -141637,58 +141840,31 @@
       "commodity": null,
       "impact": null,
       "why": ""
-    },
-    {
-      "source": "Mining/Metals",
-      "title": "Brightstar clears way for January gold mining start",
-      "summary": "Brightstar has finished its first blast at Lord Byron, readying for gold mining next month and production in June.",
-      "link": "https://www.mining.com/brightstar-clears-way-for-january-gold-mining-start/",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "Mining/Metals",
-      "title": "Gunnison Copper sets 2027 Arizona development targets",
-      "summary": "Gunnison Copper will update its resource estimate and expand testing of new copper processing tech next year.",
-      "link": "https://www.mining.com/gunnison-copper-sets-2027-arizona-development-targets/",
-      "commodity": null,
-      "impact": null,
-      "why": ""
-    },
-    {
-      "source": "Mining/Metals",
-      "title": "Climate risks could cut Chile copper projects value by 58%",
-      "summary": "GEM\u2019s model shows tighter emissions rules drive the biggest loss, while expanded desalination pays off in all scenarios.",
-      "link": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
-      "commodity": null,
-      "impact": null,
-      "why": ""
     }
   ],
   "successful_strategies": [
     {
       "strategy": "Trend (20/50 MA)",
-      "avg_sharpe": 0.69,
-      "avg_cagr": 17.9,
+      "avg_sharpe": 0.68,
+      "avg_cagr": 17.8,
       "avg_win": 48.0
     },
     {
       "strategy": "Donchian breakout (20/10)",
       "avg_sharpe": 0.32,
-      "avg_cagr": -3.8,
+      "avg_cagr": -3.9,
       "avg_win": 42.5
     },
     {
       "strategy": "Supertrend (10,3)",
       "avg_sharpe": 0.25,
-      "avg_cagr": -3.9,
+      "avg_cagr": -3.8,
       "avg_win": 45.7
     },
     {
       "strategy": "Keltner breakout (ATR)",
       "avg_sharpe": 0.12,
-      "avg_cagr": -10.0,
+      "avg_cagr": -10.1,
       "avg_win": 32.6
     },
     {
@@ -141698,16 +141874,16 @@
       "avg_win": 61.8
     },
     {
-      "strategy": "Momentum (90d)",
-      "avg_sharpe": 0.07,
-      "avg_cagr": -9.9,
-      "avg_win": 39.6
-    },
-    {
       "strategy": "RSI(2) mean-reversion",
       "avg_sharpe": 0.07,
-      "avg_cagr": 0.1,
+      "avg_cagr": 0.0,
       "avg_win": 66.7
+    },
+    {
+      "strategy": "Momentum (90d)",
+      "avg_sharpe": 0.06,
+      "avg_cagr": -10.1,
+      "avg_win": 39.6
     },
     {
       "strategy": "Event + Trend filter",
@@ -141718,13 +141894,13 @@
     {
       "strategy": "Seasonality (month bias)",
       "avg_sharpe": -0.23,
-      "avg_cagr": -23.2,
-      "avg_win": 41.8
+      "avg_cagr": -23.1,
+      "avg_win": 41.7
     },
     {
       "strategy": "MACD (12/26/9)",
       "avg_sharpe": -0.32,
-      "avg_cagr": -20.8,
+      "avg_cagr": -20.6,
       "avg_win": 31.6
     },
     {
@@ -141735,5 +141911,5 @@
     }
   ],
   "how_to": "\n### How to take a trade from this desk\n1. **Start with the signal.** Each commodity shows a **Bullish / Bearish / Neutral**\n   verdict and a *conviction* (how many of trend, the inventory/USD event edge and\n   the news agree). Trade only the higher-conviction (2\u20133/3) setups; skip Neutral.\n2. **Use the levels.** The card gives a **reference entry, stop-loss (SL) and target**\n   \u2014 in \u20b9 on MCX when the Fyers price is live, otherwise on the international price.\n   The SL is 1.5\u00d7ATR from entry; the target is 3\u00d7ATR (a ~2:1 reward:risk).\n3. **Size by risk, not by lots.** Risk a fixed **1\u20132% of capital per trade**.\n   Quantity = (risk amount) \u00f7 (entry \u2212 SL distance). Never widen the stop.\n4. **Enter on confirmation** (a close in the signal's direction), place the SL and\n   target as a bracket, and let it run. Exit if the SL or target hits, or if the\n   signal flips.\n5. **Respect the report days.** Crude reacts to the Wed EIA inventory, gas to Thu\n   storage, metals to USD/rate shocks \u2014 the Event-Studies tab shows how the market\n   has historically moved, so avoid fresh entries into a print you can't stomach.\n6. **Lean on what has edge.** The Backtests + Trade History tabs show which\n   strategies actually worked over 3 years \u2014 prefer signals aligned with those.\n\n*Educational only \u2014 not advice. Backtests are hypothetical; manage your own risk.*\n",
-  "desk_note": "## Desk view \u2014 2026-12-24\n_AI note unavailable (set OPENROUTER_API_KEY). Rule-based summary:_\n\n### WTI Crude Oil \u2014 Bearish\n- Last 81.33 $/bbl, trend down. Bearish: trend is down; latest report skews bearish and that has an edge historically.\n- Latest report skews **bearish** \u2014 historically 85.8% hit-rate over 738 such events.\n- Leans on **Trend (20/50 MA)** (CAGR 23.5%, Sharpe 0.72, win-rate 71.4%).\n\n### Natural Gas \u2014 Neutral\n- Last 3.15 $/MMBtu, trend up. Neutral: trend is up; latest report skews bearish and that has an edge historically.\n- Latest report skews **bearish** \u2014 historically 69.0% hit-rate over 274 such events.\n- Leans on **Bollinger reversion** (CAGR 20.4%, Sharpe 0.66, win-rate 78.9%).\n\n### Gold \u2014 Neutral\n- Last 3640.2 $/oz, trend down. Neutral: trend is down; latest report skews bullish and that has an edge historically.\n- Latest report skews **bullish** \u2014 historically 55.9% hit-rate over 281 such events.\n- Leans on **Keltner breakout (ATR)** (CAGR 27.7%, Sharpe 1.21, win-rate 60.0%).\n\n### Silver \u2014 Neutral\n- Last 42.31 $/oz, trend down. Neutral: trend is down.\n- Latest report skews **bullish** \u2014 historically 52.0% hit-rate over 281 such events.\n- Leans on **Trend (20/50 MA)** (CAGR 39.5%, Sharpe 0.96, win-rate 33.3%).\n\n**Risk & caveats:** backtests are hypothetical and past reactions need not repeat. Educational only \u2014 manage your own risk."
+  "desk_note": "## Desk view \u2014 2026-12-25\n_AI note unavailable (set OPENROUTER_API_KEY). Rule-based summary:_\n\n### WTI Crude Oil \u2014 Bearish\n- Last 80.93 $/bbl, trend down. Bearish: trend is down; latest report skews bearish and that has an edge historically.\n- Latest report skews **bearish** \u2014 historically 85.8% hit-rate over 738 such events.\n- Leans on **Trend (20/50 MA)** (CAGR 23.7%, Sharpe 0.72, win-rate 71.4%).\n\n### Natural Gas \u2014 Neutral\n- Last 3.12 $/MMBtu, trend up. Neutral: trend is up.\n- Latest report skews **bearish** \u2014 historically 32.5% hit-rate over 274 such events.\n- Leans on **Bollinger reversion** (CAGR 20.4%, Sharpe 0.66, win-rate 78.9%).\n\n### Gold \u2014 Neutral\n- Last 3646.7 $/oz, trend down. Neutral: trend is down; latest report skews bullish and that has an edge historically.\n- Latest report skews **bullish** \u2014 historically 55.9% hit-rate over 281 such events.\n- Leans on **Keltner breakout (ATR)** (CAGR 27.5%, Sharpe 1.2, win-rate 60.0%).\n\n### Silver \u2014 Neutral\n- Last 42.75 $/oz, trend down. Neutral: trend is down.\n- Latest report skews **bullish** \u2014 historically 52.0% hit-rate over 281 such events.\n- Leans on **Trend (20/50 MA)** (CAGR 38.9%, Sharpe 0.95, win-rate 33.3%).\n\n**Risk & caveats:** backtests are hypothetical and past reactions need not repeat. Educational only \u2014 manage your own risk."
 }
